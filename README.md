@@ -13,12 +13,6 @@
 </p>
 
 <p align="center">
-  <a href="https://oc8.ai">Website</a> &middot;
-  <a href="https://docs.oc8.ai">Docs</a> &middot;
-  <a href="https://discord.com/invite/vEYpvzXUv">Discord</a>
-</p>
-
-<p align="center">
   <a href="docs/GETTING_STARTED.md">Getting Started</a> &middot;
   <a href="ARCHITECTURE.md">Architecture</a> &middot;
   <a href="ROADMAP.md">Roadmap</a> &middot;
@@ -174,18 +168,6 @@ Full write-up, request-flow walkthrough, and design decisions: [ARCHITECTURE.md]
 
 ## Quick start
 
-Follow the complete [Getting Started guide](docs/GETTING_STARTED.md), or use
-the guided local installer:
-
-```bash
-# Run oc8 locally (Docker)
-git clone https://github.com/oc8-ai/oc8.git
-cd oc8
-./scripts/quickstart.sh          # macOS / Linux
-# PowerShell on Windows:
-./scripts/quickstart.ps1
-```
-
 The scripts check Docker, ask which mode to run (**Community** — empty, real
 password setup; **Demo** — seeded bilingual ACME showcase behind a real
 password login, good for a hosted walkthrough on a custom domain; or **Dev** —
@@ -292,50 +274,3 @@ For a clean-install Compose smoke test:
 ```bash
 ./scripts/community-compose-fresh-install-smoke.sh
 ```
-
-## Documentation
-
-Structured like [Odoo's documentation](https://www.odoo.com/documentation/19.0/):
-
-- [Documentation hub](docs/index.md)
-- [User documentation](docs/user/index.md) — run and operate oc8
-- [Install and maintain](docs/user/install-and-maintain/index.md)
-- [Developer documentation](docs/developer/index.md) — build capas
-- [Contributing](docs/contributing/index.md) — work on oc8 core
-
-Reference:
-
-- [Getting Started](docs/GETTING_STARTED.md)
-- [Architecture](ARCHITECTURE.md)
-- [Roadmap](ROADMAP.md)
-- [Deployment guide](docs/DEPLOY.md)
-- [Scope and limitations](docs/SCOPE_AND_LIMITATIONS.md)
-- [Backup and restore](docs/BACKUP_RESTORE.md)
-- [Capa guide](capas/README.md)
-- [Security policy](SECURITY.md)
-- [Contributing](CONTRIBUTING.md)
-
-## About
-
-oc8 comes out of the [BOP Alliance](https://oc8.ai/about), a network of
-software partners spanning thousands of projects across dozens of
-countries, after years spent connecting business systems by hand. An
-agent in oc8 isn't tied to one application — it reaches the ERP, the CRM,
-the file store, and the accounting system in the same run, because they
-all speak one open protocol. Open by default, sovereign by design, human
-in control, built together with the community rather than a vendor
-roadmap decided behind closed doors.
-
-## Contributing and license
-
-Please read [CONTRIBUTING.md](CONTRIBUTING.md),
-[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md).
-
-oc8 Community (`backend/` and `frontend/`) is licensed under the **GNU Lesser
-General Public License v3.0 or later** (`LGPL-3.0-or-later`), see
-[LICENSE](LICENSE). A third-party dependency audit is
-recorded in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). Each capa
-under `capas/` also has its own license and provenance; see
-[capas/README.md](capas/README.md). Contributions are accepted under
-the [Developer Certificate of Origin](https://developercertificate.org/) —
-see [CONTRIBUTING.md](CONTRIBUTING.md).
